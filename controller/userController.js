@@ -1,4 +1,4 @@
-import User from "../Model/userSchema.js";
+import User from "../Model/user.js";
 
 export const register = async (req, res) => {
     try {
